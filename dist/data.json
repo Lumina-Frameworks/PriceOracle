@@ -1,17 +1,16 @@
 {
-  "lastUpdated": "2026-11-29T07:28:01.533Z",
+  "lastUpdated": "2026-11-30T02:08:59.378Z",
   "ram": {
     "displayName": "Memory (RAM)",
     "items": [
       {
         "id": "ddr4-16gb",
         "name": "DDR4 16GB (2x8GB) 3200MHz",
-        "price": 41.67,
-        "change": -2.5,
-        "confidence": 76,
+        "price": 41.41,
+        "change": -3.2,
+        "confidence": 79,
         "trend": "down",
         "history": [
-          44.16,
           44.18,
           44.26,
           44.36,
@@ -40,18 +39,18 @@
           42.92,
           42.85,
           42.45,
-          41.67
+          41.67,
+          41.41
         ]
       },
       {
         "id": "ddr4-32gb",
         "name": "DDR4 32GB (2x16GB) 3600MHz",
-        "price": 73.15,
-        "change": -2.1,
+        "price": 72.03,
+        "change": -3.4,
         "confidence": 79,
         "trend": "down",
         "history": [
-          77.49,
           77.56,
           77.54,
           77.57,
@@ -80,18 +79,18 @@
           74.73,
           74.79,
           74.43,
-          73.15
+          73.15,
+          72.03
         ]
       },
       {
         "id": "ddr5-32gb",
         "name": "DDR5 32GB (2x16GB) 6000MHz",
-        "price": 64.23,
-        "change": -8.2,
-        "confidence": 93,
+        "price": 63.76,
+        "change": -7.4,
+        "confidence": 92,
         "trend": "down",
         "history": [
-          81.13,
           80.38,
           80.44,
           80.26,
@@ -120,18 +119,18 @@
           67.14,
           66.02,
           64.66,
-          64.23
+          64.23,
+          63.76
         ]
       },
       {
         "id": "ddr5-64gb",
         "name": "DDR5 64GB (2x32GB) 6000MHz",
-        "price": 129.67,
-        "change": -8.2,
-        "confidence": 92,
+        "price": 127.46,
+        "change": -8.7,
+        "confidence": 91,
         "trend": "down",
         "history": [
-          164.41,
           161.75,
           161.6,
           161.48,
@@ -160,86 +159,93 @@
           135.17,
           132.64,
           131.03,
-          129.67
+          129.67,
+          127.46
         ]
       }
     ],
     "outlook": "RAM prices have adjusted lower towards realistic retail market levels as supplier supply bottlenecks ease and retail promotions take effect.",
     "news": [
       {
-        "headline": "This RTX 5070 gaming laptop just dropped in price again for Cyber Monday – Ryzen 7, 1 TB SSD, and 16 GB of DDR5",
-        "source": "PC Gamer",
-        "date": "2026-11-28",
-        "impact": "bearish",
-        "url": "https://www.pcgamer.com/hardware/gaming-laptops/forget-the-turkey-the-best-thing-on-your-plate-this-thanksgiving-is-this-rtx-5070-laptop-for-just-usd1-299/",
-        "affectedItems": [
-          "ddr5-32gb",
-          "ddr5-64gb",
-          "rtx-5070-ti-16gb",
-          "rtx-5070-12gb"
-        ]
-      },
-      {
-        "headline": "Intel \"Bartlett Lake-S\" CPUs Reportedly Boot Natively on MSI Z690/Z790 Motherboards",
-        "source": "TechPowerUp",
-        "date": "2026-11-23",
-        "impact": "neutral",
-        "url": "https://www.techpowerup.com/355104/intel-bartlett-lake-s-cpus-reportedly-boot-natively-on-msi-z690-z790-motherboards",
-        "affectedItems": []
-      },
-      {
-        "headline": "(PR) Montage Technology Showcases Its Full Interconnect Portfolio at the 6th Gen AMD EPYC Processor Technology Summit",
-        "source": "TechPowerUp",
-        "date": "2026-11-23",
-        "impact": "neutral",
-        "url": "https://www.techpowerup.com/355121/montage-technology-showcases-its-full-interconnect-portfolio-at-the-6th-gen-amd-epyc-processor-technology-summit",
-        "affectedItems": [
-          "ddr5-32gb",
-          "ddr5-64gb"
-        ]
-      },
-      {
-        "headline": "Shuttle Launches NW10U Ultra-Compact Mini PC with Intel \"Wildcat Lake\" Processors",
-        "source": "TechPowerUp",
-        "date": "2026-11-23",
-        "impact": "bearish",
-        "url": "https://www.techpowerup.com/355118/shuttle-launches-nw10u-ultra-compact-mini-pc-with-intel-wildcat-lake-processors",
-        "affectedItems": [
-          "ddr5-32gb",
-          "ddr5-64gb"
-        ]
-      },
-      {
-        "headline": "Another GTA VI Glitch Unlocks Frame Rates on Xbox",
-        "source": "TechPowerUp",
-        "date": "2026-11-23",
-        "impact": "neutral",
-        "url": "https://www.techpowerup.com/355125/another-gta-vi-glitch-unlocks-frame-rates-on-xbox",
-        "affectedItems": []
-      },
-      {
-        "headline": "ASUS Predicts Return to 8 GB of RAM as Budget PC Standard Soon",
-        "source": "TechPowerUp",
-        "date": "2026-11-23",
-        "impact": "bullish",
-        "url": "https://www.techpowerup.com/355133/asus-predicts-return-to-8-gb-of-ram-as-budget-pc-standard-soon",
-        "affectedItems": []
-      },
-      {
-        "headline": "HWiNFO Can Now Serve Sensor Readings to Phones and Tablets Over Your Network",
-        "source": "TechPowerUp",
-        "date": "2026-11-23",
-        "impact": "neutral",
-        "url": "https://www.techpowerup.com/355134/hwinfo-can-now-serve-sensor-readings-to-phones-and-tablets-over-your-network",
-        "affectedItems": []
-      },
-      {
-        "headline": "AMD AGESA 1.3.0.1f Patch Arrives to Limit Max vCore on Ryzen 8000 Series",
+        "headline": "Experimental XNU Linux Project Boots macOS 27 Desktop on Linux",
         "source": "TechPowerUp",
         "date": "2026-11-24",
         "impact": "neutral",
-        "url": "https://www.techpowerup.com/355153/amd-agesa-1-3-0-1f-patch-arrives-to-limit-max-vcore-on-ryzen-8000-series",
+        "url": "https://www.techpowerup.com/355147/experimental-xnu-linux-project-boots-macos-27-desktop-on-linux",
+        "affectedItems": [
+          "dgx-spark"
+        ]
+      },
+      {
+        "headline": "GTA 6 Easter Egg Opens a Portal to the Original 2002 Vice City",
+        "source": "TechPowerUp",
+        "date": "2026-11-24",
+        "impact": "neutral",
+        "url": "https://www.techpowerup.com/355136/gta-6-easter-egg-opens-a-portal-to-the-original-2002-vice-city",
         "affectedItems": []
+      },
+      {
+        "headline": "Jetway Intros MTX-RYZ1 Mini-ITX Industrial Board with Ryzen 7 PRO 8845HS",
+        "source": "TechPowerUp",
+        "date": "2026-11-24",
+        "impact": "neutral",
+        "url": "https://www.techpowerup.com/355148/jetway-intros-mtx-ryz1-mini-itx-industrial-board-with-ryzen-7-pro-8845hs",
+        "affectedItems": [
+          "ddr5-32gb",
+          "ddr5-64gb"
+        ]
+      },
+      {
+        "headline": "(PR) Team Group Industrial Enhances S845 Embedded Storage Solutions",
+        "source": "TechPowerUp",
+        "date": "2026-11-24",
+        "impact": "neutral",
+        "url": "https://www.techpowerup.com/355154/team-group-industrial-enhances-s845-embedded-storage-solutions",
+        "affectedItems": []
+      },
+      {
+        "headline": "(PR) XERON Launches Upgraded C LAB Chassis",
+        "source": "TechPowerUp",
+        "date": "2026-11-24",
+        "impact": "neutral",
+        "url": "https://www.techpowerup.com/355158/xeron-launches-upgraded-c-lab-chassis",
+        "affectedItems": []
+      },
+      {
+        "headline": "(PR) Geometric Future Debuts a Color-Matching PSU and Fan Lineup: Alpha Series and Squama 3005",
+        "source": "TechPowerUp",
+        "date": "2026-11-24",
+        "impact": "neutral",
+        "url": "https://www.techpowerup.com/355159/geometric-future-debuts-a-color-matching-psu-and-fan-lineup-alpha-series-and-squama-3005",
+        "affectedItems": []
+      },
+      {
+        "headline": "INNO3D's Single-Slot RTX 5060 Ti PRO Gets Listed in Japan for About $1,060",
+        "source": "TechPowerUp",
+        "date": "2026-11-24",
+        "impact": "neutral",
+        "url": "https://www.techpowerup.com/355171/inno3ds-single-slot-rtx-5060-ti-pro-gets-listed-in-japan-for-about-usd-1-060",
+        "affectedItems": [
+          "rtx-5090",
+          "rtx-5080",
+          "rtx-5070-ti-16gb",
+          "rtx-5070-12gb",
+          "rtx-5060-ti-16gb",
+          "rtx-5060-ti-8gb",
+          "rtx-5060-8gb"
+        ]
+      },
+      {
+        "headline": "Maxsun Launches MS-Terminator Z890-C WIFI Motherboard",
+        "source": "TechPowerUp",
+        "date": "2026-11-24",
+        "impact": "neutral",
+        "url": "https://www.techpowerup.com/355183/maxsun-launches-ms-terminator-z890-c-wifi-motherboard",
+        "affectedItems": [
+          "ddr5-32gb",
+          "ddr5-64gb",
+          "ssd-1tb-pcie5"
+        ]
       }
     ]
   },
@@ -249,12 +255,11 @@
       {
         "id": "dgx-spark",
         "name": "NVIDIA DGX Spark 128GB",
-        "price": 4299.72,
-        "change": 5.3,
-        "confidence": 83,
+        "price": 4321.38,
+        "change": 6.1,
+        "confidence": 87,
         "trend": "up",
         "history": [
-          4494.14,
           4484.14,
           4488.15,
           4488.68,
@@ -283,18 +288,18 @@
           4115.48,
           4148.6,
           4223.72,
-          4299.72
+          4299.72,
+          4321.38
         ]
       },
       {
         "id": "rtx-5090",
         "name": "NVIDIA GeForce RTX 5090 32GB",
-        "price": 4920.73,
-        "change": 0.3,
-        "confidence": 79,
-        "trend": "up",
+        "price": 4828.56,
+        "change": -1.6,
+        "confidence": 88,
+        "trend": "down",
         "history": [
-          4364.35,
           4357.47,
           4390.42,
           4389.62,
@@ -323,18 +328,18 @@
           4826.59,
           4815.06,
           4851.67,
-          4920.73
+          4920.73,
+          4828.56
         ]
       },
       {
         "id": "rtx-5080",
         "name": "NVIDIA GeForce RTX 5080 16GB",
-        "price": 1798.84,
-        "change": -2,
-        "confidence": 79,
+        "price": 1760.26,
+        "change": -4.3,
+        "confidence": 81,
         "trend": "down",
         "history": [
-          1665.44,
           1693.92,
           1722.22,
           1736.91,
@@ -363,18 +368,18 @@
           1811.33,
           1782.4,
           1795.51,
-          1798.84
+          1798.84,
+          1760.26
         ]
       },
       {
         "id": "rtx-3090-24gb",
         "name": "NVIDIA GeForce RTX 3090 24GB",
-        "price": 1131.67,
-        "change": 0.4,
-        "confidence": 67,
+        "price": 1131.11,
+        "change": 0.5,
+        "confidence": 60,
         "trend": "up",
         "history": [
-          1058.02,
           1059.2,
           1070.98,
           1090.71,
@@ -403,18 +408,18 @@
           1127.73,
           1128.54,
           1129.88,
-          1131.67
+          1131.67,
+          1131.11
         ]
       },
       {
         "id": "rtx-4080-super",
         "name": "NVIDIA GeForce RTX 4080 Super 16GB",
-        "price": 1078.51,
-        "change": 0.2,
-        "confidence": 70,
+        "price": 1081.05,
+        "change": 0.6,
+        "confidence": 73,
         "trend": "up",
         "history": [
-          1077.58,
           1079.88,
           1078.54,
           1079.97,
@@ -443,18 +448,18 @@
           1076.78,
           1075,
           1075.9,
-          1078.51
+          1078.51,
+          1081.05
         ]
       },
       {
         "id": "rtx-5070-ti-16gb",
         "name": "NVIDIA GeForce RTX 5070 Ti 16GB",
-        "price": 608.86,
-        "change": -4,
-        "confidence": 88,
+        "price": 597.37,
+        "change": -3.7,
+        "confidence": 89,
         "trend": "down",
         "history": [
-          783.61,
           784.22,
           778.47,
           769.04,
@@ -483,18 +488,18 @@
           612.67,
           611.34,
           616.7,
-          608.86
+          608.86,
+          597.37
         ]
       },
       {
         "id": "rx-9070-xt",
         "name": "AMD Radeon RX 9070 XT 16GB",
-        "price": 509.27,
-        "change": -2.9,
-        "confidence": 88,
+        "price": 509.06,
+        "change": -2.7,
+        "confidence": 73,
         "trend": "down",
         "history": [
-          522.51,
           514.62,
           513.55,
           522.64,
@@ -523,18 +528,18 @@
           516.09,
           516.89,
           515.72,
-          509.27
+          509.27,
+          509.06
         ]
       },
       {
         "id": "rtx-3080-10gb",
         "name": "NVIDIA GeForce RTX 3080 10GB",
-        "price": 673.07,
-        "change": -0.3,
-        "confidence": 67,
+        "price": 673.02,
+        "change": -0.4,
+        "confidence": 76,
         "trend": "down",
         "history": [
-          666.55,
           667.31,
           668.81,
           669.4,
@@ -563,18 +568,18 @@
           675.02,
           673.6,
           672.74,
-          673.07
+          673.07,
+          673.02
         ]
       },
       {
         "id": "rtx-5070-12gb",
         "name": "NVIDIA GeForce RTX 5070 12GB",
-        "price": 442.5,
-        "change": -3.2,
+        "price": 439.35,
+        "change": -2.1,
         "confidence": 84,
         "trend": "down",
         "history": [
-          572.56,
           572.71,
           566.85,
           557.98,
@@ -603,18 +608,18 @@
           441.12,
           440.5,
           445.02,
-          442.5
+          442.5,
+          439.35
         ]
       },
       {
         "id": "rtx-4070",
         "name": "NVIDIA GeForce RTX 4070 12GB",
-        "price": 535.38,
-        "change": 0.6,
-        "confidence": 64,
+        "price": 534.46,
+        "change": 0.3,
+        "confidence": 61,
         "trend": "up",
         "history": [
-          523.46,
           524.12,
           530.25,
           540.8,
@@ -643,18 +648,18 @@
           534.07,
           533.61,
           534.78,
-          535.38
+          535.38,
+          534.46
         ]
       },
       {
         "id": "rtx-5060-ti-16gb",
         "name": "NVIDIA GeForce RTX 5060 Ti 16GB",
-        "price": 395.83,
-        "change": -3.3,
-        "confidence": 76,
+        "price": 394.85,
+        "change": -1.8,
+        "confidence": 80,
         "trend": "down",
         "history": [
-          474.05,
           469.51,
           460.4,
           458.5,
@@ -683,18 +688,18 @@
           390.08,
           382.17,
           389.81,
-          395.83
+          395.83,
+          394.85
         ]
       },
       {
         "id": "rx-7800-xt",
         "name": "AMD Radeon RX 7800 XT 16GB",
-        "price": 505.52,
-        "change": 0.3,
-        "confidence": 70,
+        "price": 504.43,
+        "change": 0.2,
+        "confidence": 63,
         "trend": "up",
         "history": [
-          507.36,
           506.76,
           506.41,
           506.26,
@@ -723,18 +728,18 @@
           502.72,
           503.38,
           504.58,
-          505.52
+          505.52,
+          504.43
         ]
       },
       {
         "id": "rtx-5060-ti-8gb",
         "name": "NVIDIA GeForce RTX 5060 Ti 8GB",
-        "price": 380.13,
-        "change": -1.7,
-        "confidence": 77,
+        "price": 380.34,
+        "change": -1.2,
+        "confidence": 79,
         "trend": "down",
         "history": [
-          432.86,
           430.06,
           424.29,
           420.56,
@@ -763,18 +768,18 @@
           373.82,
           369.11,
           373.39,
-          380.13
+          380.13,
+          380.34
         ]
       },
       {
         "id": "rtx-3070-8gb",
         "name": "NVIDIA GeForce RTX 3070 8GB",
-        "price": 382.16,
-        "change": 0.2,
-        "confidence": 70,
-        "trend": "up",
+        "price": 381.46,
+        "change": -0.1,
+        "confidence": 67,
+        "trend": "down",
         "history": [
-          379.7,
           379.84,
           380.58,
           380.59,
@@ -803,18 +808,18 @@
           382.43,
           382.76,
           381.98,
-          382.16
+          382.16,
+          381.46
         ]
       },
       {
         "id": "rtx-5060-8gb",
         "name": "NVIDIA GeForce RTX 5060 8GB",
-        "price": 264,
-        "change": -2.2,
-        "confidence": 77,
+        "price": 264.13,
+        "change": 0,
+        "confidence": 78,
         "trend": "down",
         "history": [
-          311.72,
           308.54,
           304.33,
           302.07,
@@ -843,18 +848,18 @@
           258.19,
           254.62,
           259.3,
-          264
+          264,
+          264.13
         ]
       },
       {
         "id": "rtx-4060",
         "name": "NVIDIA GeForce RTX 4060 8GB",
-        "price": 343.03,
+        "price": 342.56,
         "change": 0,
         "confidence": 62,
-        "trend": "down",
+        "trend": "up",
         "history": [
-          312.49,
           312.36,
           312.42,
           312.82,
@@ -883,18 +888,18 @@
           343.9,
           343.2,
           343,
-          343.03
+          343.03,
+          342.56
         ]
       },
       {
         "id": "rtx-3060-12gb",
         "name": "NVIDIA GeForce RTX 3060 12GB",
-        "price": 228.4,
-        "change": 2.8,
-        "confidence": 80,
+        "price": 227.89,
+        "change": 2.5,
+        "confidence": 60,
         "trend": "up",
         "history": [
-          245.17,
           245.54,
           245.48,
           245.49,
@@ -923,83 +928,82 @@
           222.47,
           222.41,
           226.1,
-          228.4
+          228.4,
+          227.89
         ]
       }
     ],
     "outlook": "Flagship Blackwell cards remain expensive on thin retail supply and AI/workstation pull. Mid-range Ada Lovelace pricing is sticky, while AMD continues tactical discounts on outgoing RDNA3 inventory ahead of broader RDNA4 availability.",
     "news": [
       {
-        "headline": "NVIDIA's SSD Writing Bug Needs Another Hotfix as Issue Returns",
-        "source": "TechPowerUp",
-        "date": "2026-11-23",
-        "impact": "neutral",
-        "url": "https://www.techpowerup.com/355102/nvidias-ssd-writing-bug-needs-another-hotfix-as-issue-returns",
-        "affectedItems": []
-      },
-      {
-        "headline": "NVIDIA GeForce 621.40 WHQL Game Ready Drivers Released",
+        "headline": "TCL Debuts 120 Hz IPS LCD Drawing Just 1 W in Lenovo Yoga Prototype Laptop",
         "source": "TechPowerUp",
         "date": "2026-11-24",
         "impact": "neutral",
-        "url": "https://www.techpowerup.com/355166/nvidia-geforce-621-40-whql-game-ready-drivers-released",
+        "url": "https://www.techpowerup.com/355145/tcl-debuts-120-hz-ips-lcd-drawing-just-1-w-in-lenovo-yoga-prototype-laptop",
         "affectedItems": []
       },
       {
-        "headline": "Ubuntu 26.10 Improves Intel Panther Lake iGPU Performance on Linux",
+        "headline": "ASUS ROG XG Station 3 Gets EU Launch and Immediately Sells Below MSRP",
         "source": "TechPowerUp",
-        "date": "2026-11-24",
-        "impact": "bullish",
-        "url": "https://www.techpowerup.com/355173/ubuntu-26-10-improves-intel-panther-lake-igpu-performance-on-linux",
+        "date": "2026-11-25",
+        "impact": "bearish",
+        "url": "https://www.techpowerup.com/355214/asus-rog-xg-station-3-gets-eu-launch-and-immediately-sells-below-msrp",
         "affectedItems": []
       },
       {
-        "headline": "AMD's Jack Huynh Sets a New GPU Clock Speed Record With the Radeon RX 9060 XT",
+        "headline": "HKC Launches Shield 27Q420B Gaming Monitor with 420 Hz and Mini LED Backlight",
         "source": "TechPowerUp",
-        "date": "2026-11-24",
+        "date": "2026-11-26",
+        "impact": "bearish",
+        "url": "https://www.techpowerup.com/355248/hkc-launches-shield-27q420b-gaming-monitor-with-420-hz-and-mini-led-backlight",
+        "affectedItems": []
+      },
+      {
+        "headline": "AMD's RDNA 5 Set for Linux Kernel 7.5 Support",
+        "source": "TechPowerUp",
+        "date": "2026-11-27",
         "impact": "neutral",
-        "url": "https://www.techpowerup.com/355186/amds-jack-huynh-sets-a-new-gpu-clock-speed-record-with-the-radeon-rx-9060-xt",
+        "url": "https://www.techpowerup.com/355263/amds-rdna-5-set-for-linux-kernel-7-5-support",
         "affectedItems": []
       },
       {
-        "headline": "(PR) ASRock Launches Taichi AQUA 360 LCD All-In-One Liquid Cooler",
+        "headline": "TSMC Sees Most Chipmakers Bypassing A16 on the Way to A14",
         "source": "TechPowerUp",
-        "date": "2026-11-27",
+        "date": "2026-11-29",
         "impact": "neutral",
-        "url": "https://www.techpowerup.com/355264/asrock-launches-taichi-aqua-360-lcd-all-in-one-liquid-cooler",
+        "url": "https://www.techpowerup.com/355294/tsmc-sees-most-chipmakers-bypassing-a16-on-the-way-to-a14",
         "affectedItems": []
       },
       {
-        "headline": "GIGABYTE and Newegg Bring \"AORUS VS40\" to Southern California in November 2026",
-        "source": "TechPowerUp",
-        "date": "2026-11-27",
-        "impact": "bullish",
-        "url": "https://www.techpowerup.com/355019/gigabyte-and-newegg-bring-aorus-vs40-to-southern-california-in-november-2026",
-        "affectedItems": []
-      },
-      {
-        "headline": "MSI's RTX 50-Series Supply in China Reportedly Shrinks Further",
-        "source": "TechPowerUp",
-        "date": "2026-11-27",
-        "impact": "bullish",
-        "url": "https://www.techpowerup.com/355278/msis-rtx-50-series-supply-in-china-reportedly-shrinks-further",
+        "headline": "Thermaltake’s budget RTX 5060 Ti gaming desktops are as little as $1,299",
+        "source": "Tom's Hardware",
+        "date": "2026-11-28",
+        "impact": "neutral",
+        "url": "https://www.tomshardware.com/desktops/gaming-pcs/thermaltakes-budget-rtx-5060-ti-gaming-desktops-are-as-little-as-usd1-299-choose-between-ddr4-and-ddr5-configurations-with-up-to-usd100-off",
         "affectedItems": [
-          "rtx-5090",
-          "rtx-5080",
-          "rtx-5070-ti-16gb",
-          "rtx-5070-12gb",
           "rtx-5060-ti-16gb",
           "rtx-5060-ti-8gb",
-          "rtx-5060-8gb",
-          "rtx-3060-12gb"
+          "rtx-5060-8gb"
         ]
       },
       {
-        "headline": "Put Your GPU to Work: Offline AI Video Enhancement with Aiarty (Black Friday Deal)",
-        "source": "TechPowerUp",
-        "date": "2026-11-29",
-        "impact": "bearish",
-        "url": "https://www.techpowerup.com/354822/put-your-gpu-to-work-offline-ai-video-enhancement-with-aiarty-black-friday-deal",
+        "headline": "Save $400 on this RTX 5070 Ti gaming laptop",
+        "source": "Tom's Hardware",
+        "date": "2026-11-28",
+        "impact": "neutral",
+        "url": "https://www.tomshardware.com/pc-components/save-usd400-on-this-rtx-5070-ti-gaming-laptop-msi-vector-16-hx-ai-with-intel-core-ultra-7-and-16gb-ddr5-ram-drops-to-usd1-599",
+        "affectedItems": [
+          "rtx-5070-ti-16gb",
+          "rtx-5070-12gb"
+        ]
+      },
+      {
+        "headline": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
+        "source": "Tom's Hardware",
+        "date": "2026-11-28",
+        "impact": "neutral",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
         "affectedItems": []
       }
     ]
@@ -1010,12 +1014,11 @@
       {
         "id": "i5-14600k",
         "name": "Intel Core i5-14600K 14-Core",
-        "price": 260.25,
-        "change": -1,
-        "confidence": 73,
+        "price": 260.44,
+        "change": -0.8,
+        "confidence": 63,
         "trend": "down",
         "history": [
-          268.17,
           267.43,
           267.45,
           267.65,
@@ -1044,18 +1047,18 @@
           261.24,
           261.48,
           260.86,
-          260.25
+          260.25,
+          260.44
         ]
       },
       {
         "id": "i7-14700k",
         "name": "Intel Core i7-14700K 20-Core",
-        "price": 345.92,
-        "change": -0.1,
-        "confidence": 67,
+        "price": 344.74,
+        "change": -0.5,
+        "confidence": 70,
         "trend": "down",
         "history": [
-          354.53,
           354.33,
           354.41,
           353.95,
@@ -1084,18 +1087,18 @@
           346.16,
           346.26,
           346.03,
-          345.92
+          345.92,
+          344.74
         ]
       },
       {
         "id": "i9-14900k",
         "name": "Intel Core i9-14900K 24-Core",
-        "price": 412.49,
-        "change": -0.7,
-        "confidence": 68,
+        "price": 403.14,
+        "change": -2.7,
+        "confidence": 83,
         "trend": "down",
         "history": [
-          437.5,
           437.69,
           437.06,
           436.39,
@@ -1124,18 +1127,18 @@
           414.12,
           413.1,
           413.12,
-          412.49
+          412.49,
+          403.14
         ]
       },
       {
         "id": "ryzen-7600x",
         "name": "AMD Ryzen 5 7600X 6-Core",
-        "price": 223.8,
-        "change": 0.1,
-        "confidence": 63,
+        "price": 224.29,
+        "change": 0.4,
+        "confidence": 67,
         "trend": "up",
         "history": [
-          220.45,
           220.89,
           221.24,
           221.22,
@@ -1164,18 +1167,18 @@
           223.19,
           223.04,
           223.58,
-          223.8
+          223.8,
+          224.29
         ]
       },
       {
         "id": "ryzen-7800x3d",
         "name": "AMD Ryzen 7 7800X3D 8-Core",
-        "price": 447.02,
-        "change": 0.5,
-        "confidence": 79,
+        "price": 448.05,
+        "change": 0.3,
+        "confidence": 70,
         "trend": "up",
         "history": [
-          431.54,
           431.29,
           432.54,
           432.28,
@@ -1204,18 +1207,18 @@
           447.28,
           448.29,
           449.87,
-          447.02
+          447.02,
+          448.05
         ]
       },
       {
         "id": "ryzen-9800x3d",
         "name": "AMD Ryzen 7 9800X3D 8-Core",
-        "price": 359.52,
-        "change": -0.5,
-        "confidence": 83,
+        "price": 359.47,
+        "change": -0.7,
+        "confidence": 78,
         "trend": "down",
         "history": [
-          420.88,
           416.99,
           415.29,
           407.07,
@@ -1244,12 +1247,39 @@
           362.23,
           356.13,
           356.85,
-          359.52
+          359.52,
+          359.47
         ]
       }
     ],
     "outlook": "X3D chips from AMD continue to lead gaming demand and hold stronger pricing power. Intel 14th-gen desktop processors are still in clearance mode as channel inventory rotates toward newer platforms, creating short-term buying opportunities.",
     "news": [
+      {
+        "headline": "Intel Core Ultra 4000 \"Nova Lake-S\" Preliminary Specs Leaked",
+        "source": "TechPowerUp",
+        "date": "2026-11-25",
+        "impact": "bearish",
+        "url": "https://www.techpowerup.com/355195/intel-core-ultra-4000-nova-lake-s-preliminary-specs-leaked",
+        "affectedItems": []
+      },
+      {
+        "headline": "Thermal Grizzly Launches Delid Heat Mate for Lower-Risk DIY CPU Delidding",
+        "source": "TechPowerUp",
+        "date": "2026-11-26",
+        "impact": "neutral",
+        "url": "https://www.techpowerup.com/355224/thermal-grizzly-launches-delid-heat-mate-for-lower-risk-diy-cpu-delidding",
+        "affectedItems": []
+      },
+      {
+        "headline": "Intel's flagship Core i9-14900K drops to all-time low price of $359.99",
+        "source": "Tom's Hardware",
+        "date": "2026-11-29",
+        "impact": "bearish",
+        "url": "https://www.tomshardware.com/pc-components/cpus/intels-flagship-core-i9-14900k-drops-to-all-time-low-price-of-usd359-99-deal-on-raptor-lake-refresh-cpu-beats-previous-best-by-usd40",
+        "affectedItems": [
+          "i9-14900k"
+        ]
+      },
       {
         "headline": "Intel \"Moon Lake\" and \"Wildcat Lake Refresh\" Compute Tile Sizes Leaked",
         "source": "TechPowerUp",
@@ -1292,32 +1322,6 @@
         "impact": "neutral",
         "url": "https://www.techpowerup.com/355151/asrock-industrial-unveils-robotics-in-a-box-to-democratize-physical-ai-development",
         "affectedItems": []
-      },
-      {
-        "headline": "TechPowerUp x Formula V Line Giveaway: The Winners",
-        "source": "TechPowerUp",
-        "date": "2026-11-23",
-        "impact": "neutral",
-        "url": "https://www.techpowerup.com/355107/techpowerup-x-formula-v-line-giveaway-the-winners",
-        "affectedItems": []
-      },
-      {
-        "headline": "AMD Ryzen 7 9800X3D plummets to an all-time low of $369 at Amazon",
-        "source": "Tom's Hardware",
-        "date": "2026-11-26",
-        "impact": "bearish",
-        "url": "https://www.tomshardware.com/pc-components/cpus/amds-dominant-ryzen-7-9800x3d-plummets-to-all-time-low-of-usd369-at-amazon-astonishing-gaming-performance-for-am5",
-        "affectedItems": [
-          "ryzen-9800x3d"
-        ]
-      },
-      {
-        "headline": "CPU Price Index 2026",
-        "source": "Tom's Hardware",
-        "date": "2026-11-26",
-        "impact": "neutral",
-        "url": "https://www.tomshardware.com/gift-guides-seasonal-sales/lowest-cpu-prices-2026",
-        "affectedItems": []
       }
     ]
   },
@@ -1327,12 +1331,11 @@
       {
         "id": "ssd-1tb-nvme",
         "name": "1TB NVMe SSD (PCIe 4.0)",
-        "price": 42.82,
-        "change": -8,
+        "price": 42.28,
+        "change": -7.4,
         "confidence": 85,
         "trend": "down",
         "history": [
-          51.96,
           51.94,
           52.04,
           52.27,
@@ -1361,18 +1364,18 @@
           44.46,
           43.68,
           43.02,
-          42.82
+          42.82,
+          42.28
         ]
       },
       {
         "id": "ssd-2tb-nvme",
         "name": "2TB NVMe SSD (PCIe 4.0)",
-        "price": 132.03,
-        "change": -0.3,
-        "confidence": 81,
+        "price": 132.09,
+        "change": -0.5,
+        "confidence": 71,
         "trend": "down",
         "history": [
-          132.63,
           130.83,
           130.81,
           131.37,
@@ -1401,18 +1404,18 @@
           133.24,
           133.59,
           134.1,
-          132.03
+          132.03,
+          132.09
         ]
       },
       {
         "id": "ssd-4tb-nvme",
         "name": "4TB NVMe SSD (PCIe 4.0)",
-        "price": 315.21,
-        "change": -2.6,
-        "confidence": 64,
+        "price": 313.76,
+        "change": -1,
+        "confidence": 80,
         "trend": "down",
         "history": [
-          309.39,
           310.45,
           311.04,
           311.97,
@@ -1441,18 +1444,18 @@
           313.91,
           314.69,
           315.16,
-          315.21
+          315.21,
+          313.76
         ]
       },
       {
         "id": "ssd-1tb-pcie5",
         "name": "1TB NVMe SSD (PCIe 5.0)",
-        "price": 145.72,
-        "change": -2.6,
-        "confidence": 92,
+        "price": 146.24,
+        "change": -2.4,
+        "confidence": 67,
         "trend": "down",
         "history": [
-          142.49,
           142.97,
           143.51,
           143.6,
@@ -1481,18 +1484,18 @@
           147.5,
           146.74,
           147.4,
-          145.72
+          145.72,
+          146.24
         ]
       },
       {
         "id": "hdd-4tb",
         "name": "4TB HDD 7200RPM",
-        "price": 110.58,
-        "change": 0.8,
+        "price": 110.79,
+        "change": 0.7,
         "confidence": 70,
         "trend": "up",
         "history": [
-          104.13,
           104.43,
           104.77,
           105.07,
@@ -1521,18 +1524,18 @@
           110.29,
           110.3,
           110.26,
-          110.58
+          110.58,
+          110.79
         ]
       },
       {
         "id": "hdd-8tb",
         "name": "8TB HDD 7200RPM",
-        "price": 197.37,
-        "change": 1.3,
+        "price": 197.65,
+        "change": 1.4,
         "confidence": 77,
         "trend": "up",
         "history": [
-          185.62,
           185.62,
           186.21,
           186.68,
@@ -1561,12 +1564,45 @@
           195.79,
           196.13,
           196.55,
-          197.37
+          197.37,
+          197.65
         ]
       }
     ],
     "outlook": "NAND pricing is turning bullish as AI servers and data centers absorb enterprise SSD capacity. Consumer NVMe kits are rising off recent lows, while HDDs firm up on cloud restocking. PCIe 5.0 drives remain premium but less volatile than earlier in the year.",
     "news": [
+      {
+        "headline": "Samsung Doubles Down on V9 NAND in China",
+        "source": "TechPowerUp",
+        "date": "2026-11-25",
+        "impact": "neutral",
+        "url": "https://www.techpowerup.com/355189/samsung-doubles-down-on-v9-nand-in-china",
+        "affectedItems": []
+      },
+      {
+        "headline": "(PR) QNAP Launches 2U 12-inch Short-Depth 8-Bay HDD NAS TS-h1065eU/TS-h1065eU-RP",
+        "source": "TechPowerUp",
+        "date": "2026-11-25",
+        "impact": "neutral",
+        "url": "https://www.techpowerup.com/355201/qnap-launches-2u-12-inch-short-depth-8-bay-hdd-nas-ts-h1065eu-ts-h1065eu-rp",
+        "affectedItems": []
+      },
+      {
+        "headline": "Lexar's fast 4TB Gen 5 SSD is $350 off this Cyber Monday",
+        "source": "Tom's Hardware",
+        "date": "2026-11-29",
+        "impact": "bearish",
+        "url": "https://www.tomshardware.com/pc-components/ssds/lexars-fast-4tb-gen-5-ssd-is-now-35-percent-off-this-cyber-monday-usd350-discount-makes-this-high-performance-drive-just-16-cents-per-gb",
+        "affectedItems": []
+      },
+      {
+        "headline": "Deep sale on Dell’s XPS 13 drops the price even lower to just $499.99",
+        "source": "Tom's Hardware",
+        "date": "2026-11-29",
+        "impact": "bearish",
+        "url": "https://www.tomshardware.com/laptops/deep-sale-on-dells-xps-13-drops-the-price-even-lower-to-just-usd499-99-save-usd50-and-get-twice-as-much-storage-at-best-buy",
+        "affectedItems": []
+      },
       {
         "headline": "This Silicon Power SSD is selling for a stunning 10 cents per GB — at only $209, this is the best 2TB SSD deal on Newegg",
         "source": "Tom's Hardware",
@@ -1603,42 +1639,6 @@
         "impact": "neutral",
         "url": "https://www.tomshardware.com/pc-components/boost-your-storage-while-this-6tb-wd-my-passport-external-hard-drive-is-usd90-off-just-4-cents-per-gb-2-25-inch-drive-now-usd239",
         "affectedItems": []
-      },
-      {
-        "headline": "Score a huge 49% saving on a 2TB Samsung 9100 Pro SSD while you can",
-        "source": "Tom's Hardware",
-        "date": "2026-11-28",
-        "impact": "neutral",
-        "url": "https://www.tomshardware.com/pc-components/ssds/samsungs-speedy-9100-pro-gen-5-2tb-ssd-is-half-price-get-super-fast-ssd-storage-back-to-lowest-price-this-year",
-        "affectedItems": [
-          "ssd-2tb-nvme"
-        ]
-      },
-      {
-        "headline": "This 2TB MSI Spatium SSD is only 7 cents per GB in terrific Cyber Monday deal",
-        "source": "Tom's Hardware",
-        "date": "2026-11-28",
-        "impact": "bearish",
-        "url": "https://www.tomshardware.com/pc-components/this-2tb-msi-spatium-m560-is-only-7-cents-per-gb-in-cyber-monday-deal-the-budget-friendly-pcie-5-0-nvme-ssd-deal-youve-been-waiting-for",
-        "affectedItems": [
-          "ssd-1tb-pcie5"
-        ]
-      },
-      {
-        "headline": "(PR) QNAP Introduces TS-hx65U Rackmount ZFS NAS: E1.S SSD Hybrid Storage",
-        "source": "TechPowerUp",
-        "date": "2026-11-27",
-        "impact": "bullish",
-        "url": "https://www.techpowerup.com/355267/qnap-introduces-ts-hx65u-rackmount-zfs-nas-e1-s-ssd-hybrid-storage",
-        "affectedItems": []
-      },
-      {
-        "headline": "Black Friday SSD deals 2026",
-        "source": "PC Gamer",
-        "date": "2026-11-26",
-        "impact": "bearish",
-        "url": "https://www.pcgamer.com/black-friday-ssd-deals/",
-        "affectedItems": []
       }
     ]
   },
@@ -1648,12 +1648,11 @@
       {
         "id": "zephyrus-g14",
         "name": "ASUS ROG Zephyrus G14 (2026)",
-        "price": 1522.34,
-        "change": 0,
+        "price": 1524.7,
+        "change": 0.1,
         "confidence": 67,
         "trend": "up",
         "history": [
-          1506.71,
           1506.3,
           1508.07,
           1508.52,
@@ -1682,18 +1681,18 @@
           1523.94,
           1525.81,
           1523.66,
-          1522.34
+          1522.34,
+          1524.7
         ]
       },
       {
         "id": "macbook-air-m3",
         "name": "Apple MacBook Air 13\" M3 8GB/256GB",
-        "price": 832,
-        "change": -2.9,
-        "confidence": 82,
+        "price": 833.34,
+        "change": -2.2,
+        "confidence": 68,
         "trend": "down",
         "history": [
-          922.15,
           932.98,
           934.76,
           932.55,
@@ -1722,18 +1721,18 @@
           837.71,
           838.19,
           839.56,
-          832
+          832,
+          833.34
         ]
       },
       {
         "id": "macbook-pro-m4",
         "name": "Apple MacBook Pro 14\" M4 16GB/512GB",
-        "price": 1306.93,
-        "change": -4.4,
-        "confidence": 81,
+        "price": 1304.82,
+        "change": -2.6,
+        "confidence": 70,
         "trend": "down",
         "history": [
-          1489.17,
           1502.94,
           1505.06,
           1502.87,
@@ -1762,18 +1761,18 @@
           1328.06,
           1327.43,
           1329.38,
-          1306.93
+          1306.93,
+          1304.82
         ]
       },
       {
         "id": "legion-5-pro",
         "name": "Lenovo Legion 5 Pro 16\" AMD",
-        "price": 1301.21,
-        "change": -0.5,
-        "confidence": 66,
-        "trend": "down",
+        "price": 1299.62,
+        "change": 0.3,
+        "confidence": 60,
+        "trend": "up",
         "history": [
-          1266.32,
           1286.62,
           1303.32,
           1320.69,
@@ -1802,18 +1801,18 @@
           1300.71,
           1303.43,
           1300.91,
-          1301.21
+          1301.21,
+          1299.62
         ]
       },
       {
         "id": "razer-blade-16",
         "name": "Razer Blade 16 RTX 4070",
-        "price": 2307.36,
-        "change": 0.3,
-        "confidence": 65,
+        "price": 2304.16,
+        "change": 0.1,
+        "confidence": 62,
         "trend": "up",
         "history": [
-          2303.4,
           2299.93,
           2311.37,
           2355.48,
@@ -1842,18 +1841,18 @@
           2297.6,
           2299.02,
           2302.66,
-          2307.36
+          2307.36,
+          2304.16
         ]
       },
       {
         "id": "thinkpad-x1",
         "name": "Lenovo ThinkPad X1 Carbon Gen 12",
-        "price": 1409.35,
-        "change": 0.2,
-        "confidence": 65,
+        "price": 1412.2,
+        "change": 0.5,
+        "confidence": 68,
         "trend": "up",
         "history": [
-          1443.2,
           1442.35,
           1443.72,
           1444.15,
@@ -1882,12 +1881,21 @@
           1410.25,
           1412.2,
           1410.18,
-          1409.35
+          1409.35,
+          1412.2
         ]
       }
     ],
     "outlook": "Apple silicon notebooks show split behavior: Air models soften during refresh cycles while Pro configs stay firm. Gaming laptops with last-gen GPUs are promotional, while premium creator and enterprise ultrabooks remain comparatively stable.",
     "news": [
+      {
+        "headline": "Best Cyber Monday Gaming laptop deals live",
+        "source": "Tom's Hardware",
+        "date": "2026-11-29",
+        "impact": "bearish",
+        "url": "https://www.tomshardware.com/live/news/best-cyber-monday-gaming-laptop-deals",
+        "affectedItems": []
+      },
       {
         "headline": "These are the best gaming laptop deals we've found this Black Friday to suit all budgets",
         "source": "Tom's Hardware",
@@ -1949,102 +1957,14 @@
         "impact": "bearish",
         "url": "https://www.tomshardware.com/laptops/gaming-laptops/best-gaming-laptop-deals-dell-msi-alienware-rog",
         "affectedItems": []
-      },
-      {
-        "headline": "GTA 6 laptop password and where to find Auntie's Place in La Perle",
-        "source": "PC Gamer",
-        "date": "2026-11-23",
-        "impact": "neutral",
-        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-laptop-password-aunties-place-la-perle/",
-        "affectedItems": []
       }
     ]
   },
   "globalNews": [
     {
-      "headline": "Intel Razor Lake-AX Could Feature GPU Performance Comparable to RTX 5070 Ti Laptop With Up To 32 Xe3P Cores & A 192 GB Memory Capacity",
-      "source": "Wccftech",
-      "date": "2026-11-29",
-      "impact": "neutral",
-      "url": "https://wccftech.com/intel-razor-lake-ax-gpu-performance-comparable-to-rtx-5070-ti/",
-      "affectedItems": []
-    },
-    {
-      "headline": "Chinese Researchers Develop Ray Tracing Algorithm That Delivers Up To 59% Faster Rendering With Less Than 1% Additional Memory Usage",
-      "source": "Wccftech",
-      "date": "2026-11-29",
-      "impact": "neutral",
-      "url": "https://wccftech.com/chinese-researchers-develop-ray-tracing-algorithm-that-delivers-up-to-59-faster-rendering-with-less-than-1-additional-memory-usage/",
-      "affectedItems": []
-    },
-    {
-      "headline": "This PCIe 5.0 Expansion Card Turns A Single x16 Slot Into Four GPU Connections, Opening Up New Possibilities For Local AI Rigs",
-      "source": "Wccftech",
-      "date": "2026-11-29",
-      "impact": "neutral",
-      "url": "https://wccftech.com/this-pcie-5-0-expansion-card-turns-a-single-x16-slot-into-four-gpu-connections-opening-up-new-possibilities-for-local-ai-rigs/",
-      "affectedItems": []
-    },
-    {
-      "headline": "SK hynix Employees Have Accrued About $170,000 Each In Bonuses For The Third Quarter Alone, With Payouts Split Between Cash And Company Stock",
-      "source": "Wccftech",
-      "date": "2026-11-29",
-      "impact": "neutral",
-      "url": "https://wccftech.com/sk-hynix-employees-have-accrued-about-170000-each-in-bonuses-through-the-third-quarter-with-payouts-split-between-cash-and-company-stock/",
-      "affectedItems": []
-    },
-    {
-      "headline": "Not Just NVIDIA’s Drivers, But Razer’s Audio Utility Is Also Wearing Down SSDs; One User Shows 3.2GB Of I/O Write Bytes Recorded In Less Than Two Hours",
-      "source": "Wccftech",
-      "date": "2026-11-29",
-      "impact": "neutral",
-      "url": "https://wccftech.com/razer-audio-utility-wearing-down-ssds-3-2gb-io-write-bytes/",
-      "affectedItems": []
-    },
-    {
-      "headline": "SpaceX’s One Million Data Center Satellites Got FCC Approval, But Plans To Park Unneeded Satellites Around The Sun Are On Hold",
-      "source": "Wccftech",
-      "date": "2026-11-29",
-      "impact": "neutral",
-      "url": "https://wccftech.com/spacexs-one-million-data-center-satellites-got-fcc-approval-but-plans-to-park-unneeded-satellites-around-the-sun-are-on-hold/",
-      "affectedItems": []
-    },
-    {
-      "headline": "GIGABYTE’s Control Center Development Team Was Fired After AI Analysis Revealed The Software Was Causing Frame-Pacing Issues On NVIDIA GPUs",
-      "source": "Wccftech",
-      "date": "2026-11-29",
-      "impact": "neutral",
-      "url": "https://wccftech.com/gigabyte-control-center-development-team-fired-ai-analysis-frame-pacing-nvidia-gpus/",
-      "affectedItems": []
-    },
-    {
-      "headline": "AI Bloatware Arrives On Windows 11; Lenovo Is Shipping Select Business Laptops With ChatGPT Pre-Installed, With Businesses Getting A $100 Incentive",
-      "source": "Wccftech",
-      "date": "2026-11-29",
-      "impact": "neutral",
-      "url": "https://wccftech.com/lenovo-preloads-chatgpt-windows-11-pcs-openai-100-per-seat-offer/",
-      "affectedItems": []
-    },
-    {
-      "headline": "Intel Razor Lake-S Reportedly Includes A 12 P-Core Chip With No E-Cores And 120 MB bLLC Cache, Alongside A 28-Core Variant With 144 MB",
-      "source": "Wccftech",
-      "date": "2026-11-29",
-      "impact": "neutral",
-      "url": "https://wccftech.com/intel-razor-lake-s-could-pack-a-12-p-core-only-chip-with-120-mb-of-bllc/",
-      "affectedItems": []
-    },
-    {
-      "headline": "Windows Update Is Still Pushing A Vulnerable Intel Driver That Microsoft’s Own Defender Flags As A Security Threat",
-      "source": "Wccftech",
-      "date": "2026-11-29",
-      "impact": "neutral",
-      "url": "https://wccftech.com/windows-update-is-still-pushing-a-vulnerable-intel-driver-that-microsofts-own-defender-flags-as-a-security-threat/",
-      "affectedItems": []
-    },
-    {
       "headline": "Elon Musk Brands Rival Cloud Giants “Slowpokes” and “Hyposcalers” While Saying Google Could Join Anthropic in Renting More Compute from SpaceX",
       "source": "Wccftech",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "impact": "neutral",
       "url": "https://wccftech.com/elon-musk-brands-rival-cloud-giants-slowpokes-and-hyposcalers-while-saying-google-could-join-anthropic-in-renting-more-compute-from-spacex/",
       "affectedItems": []
@@ -2052,25 +1972,105 @@
     {
       "headline": "Windows 11 Has A Built-In Wi-Fi Drop Log That Most Users Never Open, And One Command Unlocks It To Help Troubleshoot Random Disconnects",
       "source": "Wccftech",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "impact": "bearish",
       "url": "https://wccftech.com/windows-11-built-in-wi-fi-drop-log-command-troubleshoot-disconnects/",
       "affectedItems": []
     },
     {
-      "headline": "GAMING HANDHELDS",
-      "source": "VideoCardz",
-      "date": "2026-11-29",
+      "headline": "Samsung Capitalizes On TSMC’s Chip Capacity Crunch; Becomes Contender for Amazon Graviton 6 & Google Axion 3 Server CPUs Using Its 2nm Node",
+      "source": "Wccftech",
+      "date": "2026-11-30",
       "impact": "neutral",
-      "url": "https://videocardz.com/newz/ayaneo-launches-game-boy-advance-inspired-handheld-in-ice-blue-starting-at-109",
+      "url": "https://wccftech.com/samsung-2nm-contender-amazon-graviton-6-google-axion-3-cpus/",
       "affectedItems": []
     },
     {
-      "headline": "MEMORY TECHNOLOGY",
-      "source": "VideoCardz",
-      "date": "2026-11-29",
+      "headline": "AMD Radeon RX 7650 GRE Is Not Being Discontinued, But Board Partners Reportedly Can No Longer Place Orders For It",
+      "source": "Wccftech",
+      "date": "2026-11-30",
       "impact": "neutral",
-      "url": "https://videocardz.com/newz/origin-code-teases-vortex-evo-ddr5-memory-with-dual-6000-cl26-and-8000-cl34-expo-profiles",
+      "url": "https://wccftech.com/board-channels-refute-radeon-rx-7650-gre-discontinuation-rumors/",
+      "affectedItems": []
+    },
+    {
+      "headline": "HP’s OmniBook X Laptop With OLED Touchscreen, Arc B390, And 32 GB RAM Goes On Sale For Just $999",
+      "source": "Wccftech",
+      "date": "2026-11-30",
+      "impact": "bearish",
+      "url": "https://wccftech.com/hp-omnibook-x-laptop-with-oled-touchscreen-arc-b390-and-32-gb-ram-goes-on-sale-for-just-999/",
+      "affectedItems": []
+    },
+    {
+      "headline": "An Air Monitor Helped User Discover RTX 5090 Melting Inside His PC After Detecting Hazardous Airborne Particles",
+      "source": "Wccftech",
+      "date": "2026-11-30",
+      "impact": "neutral",
+      "url": "https://wccftech.com/an-air-monitor-helped-user-discover-rtx-5090-melting/",
+      "affectedItems": []
+    },
+    {
+      "headline": "While Most 4 TB M.2 SSDs Cost Over $500, Team Group Slashed Its T-Force G50 EVO 4 TB PCIe 4.0 SSD To Just $399",
+      "source": "Wccftech",
+      "date": "2026-11-30",
+      "impact": "bearish",
+      "url": "https://wccftech.com/team-group-slashed-its-g50-evo-4-tb-pcie-4-0-ssd-to-just-399/",
+      "affectedItems": []
+    },
+    {
+      "headline": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy",
+      "source": "Wccftech",
+      "date": "2026-11-30",
+      "impact": "neutral",
+      "url": "https://wccftech.com/claude-code-takes-up-to-62-more-steps-when-told-its-code-will-train-another-ai-model-fueling-research-sabotage-controversy/",
+      "affectedItems": []
+    },
+    {
+      "headline": "Massive Password Leak Exposes Nearly 2 Billion Login Records, Including Amazon, Google, Netflix, And PayPal Credentials; Even 2FA May Not Be Enough",
+      "source": "Wccftech",
+      "date": "2026-11-30",
+      "impact": "neutral",
+      "url": "https://wccftech.com/massive-password-leak-exposes-nearly-2-billion-login-records-including-amazon-google-netflix-and-paypal-credentials-even-2fa-may-not-be-enough/",
+      "affectedItems": []
+    },
+    {
+      "headline": "NVIDIA’s Shoddy GPU Drivers Caused “NVContainer” Process To Write 27TB On A User’s SSD In Just 5 Months, Prompting Him To Disable All Services",
+      "source": "Wccftech",
+      "date": "2026-11-30",
+      "impact": "neutral",
+      "url": "https://wccftech.com/nvidia-gpu-drivers-nvcontainer-27tb-ssd-writes-disable-services/",
+      "affectedItems": []
+    },
+    {
+      "headline": "Patchy Is a Free, Open-Source Photoshop Alternative With 98.7% PSD Rendering Accuracy, Outperforming GIMP, Krita, and Photopea in Developer Tests",
+      "source": "Wccftech",
+      "date": "2026-11-30",
+      "impact": "neutral",
+      "url": "https://wccftech.com/patchy-is-a-free-open-source-photoshop-alternative-with-98-7-psd-rendering-accuracy-outperforming-gimp-krita-and-photopea-in-developer-tests/",
+      "affectedItems": []
+    },
+    {
+      "headline": "Computer Scientist Yann LeCun Says “We’re Never Going To Get To Human-Level AI By Just Training On Text,” As He Compares The Biggest LLMs To A 4-Year-Old",
+      "source": "Wccftech",
+      "date": "2026-11-30",
+      "impact": "neutral",
+      "url": "https://wccftech.com/yann-lecun-never-get-to-human-level-ai-training-on-text-4-year-old/",
+      "affectedItems": []
+    },
+    {
+      "headline": "MICROSOFT WINDOWS",
+      "source": "VideoCardz",
+      "date": "2026-11-30",
+      "impact": "neutral",
+      "url": "https://videocardz.com/newz/lenovo-starts-preinstalling-chatgpt-on-windows-11-pcs",
+      "affectedItems": []
+    },
+    {
+      "headline": "CORE 2000",
+      "source": "VideoCardz",
+      "date": "2026-11-30",
+      "impact": "neutral",
+      "url": "https://videocardz.com/newz/intel-officially-lists-raptor-lake-s-next-cpus-lga1700-refresh-coming-in-2027",
       "affectedItems": []
     }
   ]
